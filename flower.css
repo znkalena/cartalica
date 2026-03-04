@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.baground {
+    background-color: pink;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+.flowers {
+position: absolute;
+height: 400px;
+width: 400px;
+left: 39%;
+bottom: 400px;
+display: block;
+animation-name: upal;
+animation-duration:5s ;
+animation-iteration-count: 1;
+animation-fill-mode: both;
+
+}
+.vase {
+    position: absolute;
+    display: block;
+    bottom: 0px;
+ height: 500px;
+ width: 600px;
+ left: 50%;
+ transform: translateX(-50%);
+}
+h1{
+ font-size: 100px;
+ text-align: center;   
+}
+@keyframes upal{
+    0%{
+      transform: translateY(-2000px);
+    }
+    100%{
+        transform: translateY(20%);
+    }
+}
